@@ -35,3 +35,13 @@ It's a little Jewish to think any work one might do is particularly special.  No
 But we are called to be perfect and some seem to have the knack of being more perfect than the rest.
 
 And that doesn't come easy.  
+
+
+---
+
+
+ Jews don't even use the Septuagint, even though it is their translation into Greek.  Instead, they (and most modern translations) use the Masoretic text:  " It was primarily copied, edited, and distributed by a group of Jews known as the Masoretes between the 7th and 10th centuries of the Common Era (CE). The oldest known complete copy, the Leningrad Codex, dates to 1009 CE and is recognized as the most complete source of biblical books in the Ben Asher tradition. " —wikipedia.  LXX was hundreds of years before Christ.  Yet KJV, ESV, NASB, NIV, etc. all use this "authoritative" 10th Century Rabbinic text.
+
+Catholic and Orthodox still use the Septuagint for OT and deuterocanonicals like Catholic versions of RSV, NAB, and the Orthodox Study Bible, which are all based on the original Greek and Aramaic of the LXX.
+
+And include books that Jews (and Protestants!) like to ignore.
